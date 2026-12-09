@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "KH",
+  "name": "Cambodia"
+ },
+ "at": "2026-12-09T20:31:30Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 37352,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11397,
+   "bytes": 899751,
+   "south": 9.9211,
+   "north": 11.5463
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11251,
+   "bytes": 899777,
+   "south": 11.5462,
+   "north": 11.9906
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11973,
+   "bytes": 899764,
+   "south": 11.9905,
+   "north": 13.5961
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 2731,
+   "bytes": 211924,
+   "south": 13.5961,
+   "north": 14.7088
+  }
+ ],
+ "bytes": 2911216,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 2119,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 2119,
+    "bytes": 240870,
+    "south": 10.3167,
+    "north": 14.7056
+   }
+  ],
+  "bytes": 240870
+ },
+ "repository": "civic-perks-osm-kh",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
