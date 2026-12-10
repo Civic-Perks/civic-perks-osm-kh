@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":104.7,"north":12.35,"east":104.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6578927595",12.34221,104.70128,"99","natural/peak"],["way/1437141660",12.34661,104.70124,"","amenity/place_of_worship"]]}

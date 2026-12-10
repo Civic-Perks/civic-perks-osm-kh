@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":10.96,"west":104.86,"north":10.97,"east":104.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/488132432",10.96442,104.86653,"Temple","amenity/place_of_worship"],["node/5099664900",10.96742,104.8673,"","amenity/ferry_terminal"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":12.34,"west":105.32,"north":12.35,"east":105.33},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/981121145",12.34019,105.32889,"","amenity/school"],["way/102211811",12.34324,105.32963,"Pagode","amenity/place_of_worship"]]}
