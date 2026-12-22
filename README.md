@@ -4,8 +4,9 @@ The named places and the cities of **Cambodia** (KH), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 37,352 places in 4 part(s) of this repository
-- 2,119 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 37,381 places in 4 part(s) of this repository
+- 2,121 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 1,067 transport stops and 48 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **28 cities**, **203 towns** and 1,888 smaller settlements, 2,119 rows in all:
+The cities and towns this repository names — **28 cities**, **203 towns** and 1,890 smaller settlements, 2,121 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |

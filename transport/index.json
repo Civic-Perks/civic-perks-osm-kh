@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "KH",
+  "name": "Cambodia"
+ },
+ "at": "2026-12-22T10:33:41Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1067,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 1067,
+   "bytes": 104842,
+   "south": 10.3554,
+   "north": 14.7036
+  }
+ ],
+ "bytes": 104842,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 48,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 48,
+    "bytes": 17318
+   }
+  ],
+  "bytes": 17318,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -4,61 +4,70 @@
   "iso": "KH",
   "name": "Cambodia"
  },
- "at": "2026-12-09T20:31:30Z",
+ "at": "2026-12-22T10:33:41Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 37352,
+ "count": 37381,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11397,
-   "bytes": 899751,
+   "count": 11396,
+   "bytes": 899747,
    "south": 9.9211,
    "north": 11.5463
   },
   {
    "file": "places/part-0002.json",
-   "count": 11251,
-   "bytes": 899777,
+   "count": 11248,
+   "bytes": 899741,
    "south": 11.5462,
-   "north": 11.9906
+   "north": 11.9904
   },
   {
    "file": "places/part-0003.json",
-   "count": 11973,
-   "bytes": 899764,
-   "south": 11.9905,
-   "north": 13.5961
+   "count": 11976,
+   "bytes": 899774,
+   "south": 11.9903,
+   "north": 13.5924
   },
   {
    "file": "places/part-0004.json",
-   "count": 2731,
-   "bytes": 211924,
-   "south": 13.5961,
+   "count": 2761,
+   "bytes": 214211,
+   "south": 13.5925,
    "north": 14.7088
   }
  ],
- "bytes": 2911216,
+ "bytes": 2913473,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
   "row": "[id, lat, lon, name, kind]",
   "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
-  "count": 2119,
+  "count": 2121,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 2119,
-    "bytes": 240870,
+    "count": 2121,
+    "bytes": 241022,
     "south": 10.3167,
     "north": 14.7056
    }
   ],
-  "bytes": 240870
+  "bytes": 241022
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:33:41Z",
+  "count": 1067,
+  "routes": 48,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-kh",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 7627
+ "cells": 7635
 }
